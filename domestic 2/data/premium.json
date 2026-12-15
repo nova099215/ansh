@@ -1,0 +1,155 @@
+{
+  "pending": {
+    "1582417980686475306:1570845325969596497": {
+      "guild_id": 1582417980686475306,
+      "user_id": 1570845325969596497,
+      "channel_id": 1582417981416415375,
+      "plan_key": "weekend",
+      "created_at": "2026-12-15T15:28:49.299830+00:00",
+      "server_link": "https://discord.gg/Rr8peGP4Z",
+      "payment_id": "8b80f7eb30d84b2289389cf4d93c0cb0"
+    },
+    "1549839545573445774:1570845325969596497": {
+      "guild_id": 1549839545573445774,
+      "user_id": 1570845325969596497,
+      "channel_id": 1555558329290326108,
+      "plan_key": "annual",
+      "created_at": "2026-12-15T17:56:16.265014+00:00",
+      "server_link": "https://discord.gg/5v98ZgVmE",
+      "invalid_screenshot_notified": true
+    }
+  },
+  "payments": {
+    "13367dcbe44c423f9c5de71b5bbb5882": {
+      "id": "13367dcbe44c423f9c5de71b5bbb5882",
+      "server_id": 1549839545573445774,
+      "server_name": "NATION ESPORTS",
+      "server_link": "https://discord.gg/yFceASmyqX",
+      "user_id": 1570845325969596497,
+      "user_tag": "hhk0685",
+      "owner_id": 1549836852595392668,
+      "owner_tag": "anshdaheriya_088",
+      "plan_key": "weekend",
+      "price": 15,
+      "status": "rejected",
+      "created_at": "2026-12-15T14:59:15.376987+00:00",
+      "expires_at": "2026-12-20T14:59:15.376987+00:00",
+      "screenshot_url": "https://cdn.discordapp.com/attachments/1582411732461027438/1582411745928937613/1797346626585.png?ex=6b22a748&is=6b2155c8&hm=5f206c86ded69e2a5613bb47773204a56433da469bb6517d38136ac5da6894af&",
+      "hq_message_id": 1582411746457682043,
+      "hq_channel_id": 1582411732461027438,
+      "rejection_reason": "Bot valid",
+      "reviewed_at": "2026-12-15T17:44:50.434021+00:00",
+      "reviewed_by_id": 1570845325969596497,
+      "reviewed_by_tag": "hhk0685"
+    },
+    "4a2dbdf58a5b4a3e8ad19b1e84b453fb": {
+      "id": "4a2dbdf58a5b4a3e8ad19b1e84b453fb",
+      "server_id": 1570845728618582106,
+      "server_name": "Hhk's server",
+      "server_link": "https://discord.gg/3umxdARXD",
+      "user_id": 1570845325969596497,
+      "user_tag": "hhk0685",
+      "owner_id": 1570845325969596497,
+      "owner_tag": "hhk0685",
+      "plan_key": "weekend",
+      "price": 15,
+      "status": "pending",
+      "created_at": "2026-12-15T15:19:28.481853+00:00",
+      "expires_at": "2026-12-20T15:19:28.481853+00:00",
+      "screenshot_url": "https://cdn.discordapp.com/attachments/1582411732461027438/1582416829391970314/1797346626585.png?ex=6b22ac04&is=6b215a84&hm=ff29c1699469e3dfea119aa5263a1108d729af86d55a3f48587afe56ec25aee9&",
+      "hq_message_id": 1582416830352588955,
+      "hq_channel_id": 1582411732461027438
+    },
+    "8b80f7eb30d84b2289389cf4d93c0cb0": {
+      "id": "8b80f7eb30d84b2289389cf4d93c0cb0",
+      "server_id": 1582417980686475306,
+      "server_name": "LIVYYYY's servers",
+      "server_link": "https://discord.gg/Rr8peGP4Z",
+      "user_id": 1570845325969596497,
+      "user_tag": "hhk0685",
+      "owner_id": 1570845325969596497,
+      "owner_tag": "hhk0685",
+      "plan_key": "weekend",
+      "price": 15,
+      "status": "approved",
+      "created_at": "2026-12-15T15:29:34.664574+00:00",
+      "expires_at": "2026-12-20T15:29:34.664574+00:00",
+      "screenshot_url": "https://cdn.discordapp.com/attachments/1582411732461027438/1582419377003823216/1797346626585.png?ex=6b22ae63&is=6b215ce3&hm=939b9540b39d04f5ba7641fbfe6deb6ffb921f12f0b040257ae24987912a7ffd&",
+      "hq_message_id": 1582419377548955729,
+      "hq_channel_id": 1582411732461027438,
+      "reviewed_at": "2026-12-15T17:39:38.502320+00:00",
+      "reviewed_by_id": 1549836852595392668,
+      "reviewed_by_tag": "anshdaheriya_088"
+    },
+    "6754db99e28a4daea749800c65010388": {
+      "id": "6754db99e28a4daea749800c65010388",
+      "server_id": 1582339880480931843,
+      "server_name": "$'s server",
+      "server_link": "https://discord.gg/um6t3tx39",
+      "user_id": 1570845325969596497,
+      "user_tag": "hhk0685",
+      "owner_id": 1549836852595392668,
+      "owner_tag": "anshdaheriya_088",
+      "plan_key": "weekend",
+      "price": 15,
+      "status": "approved",
+      "created_at": "2026-12-15T17:32:57.756868+00:00",
+      "expires_at": "2026-12-20T17:32:57.756868+00:00",
+      "screenshot_url": "https://cdn.discordapp.com/attachments/1582411732461027438/1582450444855288010/1797346626585.png?ex=6b22cb52&is=6b2179d2&hm=923a235bf2180123791ad2690072a984ebaf89b48ec96aa73ecca97712fe97b6&",
+      "hq_message_id": 1582450445480370296,
+      "hq_channel_id": 1582411732461027438,
+      "reviewed_at": "2026-12-15T17:39:18.809182+00:00",
+      "reviewed_by_id": 1549836852595392668,
+      "reviewed_by_tag": "anshdaheriya_088"
+    }
+  },
+  "subscriptions": {
+    "1549839545573445774": {
+      "status": "rejected",
+      "active": false,
+      "plan_key": "weekend",
+      "duration_days": 5,
+      "started_at": "2026-12-15T14:59:15.376987+00:00",
+      "expires_at": "2026-12-20T14:59:15.376987+00:00",
+      "payment_id": "13367dcbe44c423f9c5de71b5bbb5882",
+      "expiry_reminder_sent": false
+    },
+    "1570845728618582106": {
+      "status": "active",
+      "active": true,
+      "plan_key": "weekend",
+      "duration_days": 5,
+      "started_at": "2026-12-15T15:19:28.481853+00:00",
+      "expires_at": "2026-12-20T15:19:28.481853+00:00",
+      "payment_id": "4a2dbdf58a5b4a3e8ad19b1e84b453fb",
+      "expiry_reminder_sent": false
+    },
+    "1582417980686475306": {
+      "status": "active",
+      "active": true,
+      "plan_key": "weekend",
+      "duration_days": 5,
+      "started_at": "2026-12-15T15:29:34.664574+00:00",
+      "expires_at": "2026-12-20T15:29:34.664574+00:00",
+      "payment_id": "8b80f7eb30d84b2289389cf4d93c0cb0",
+      "expiry_reminder_sent": false
+    },
+    "1582339880480931843": {
+      "status": "active",
+      "active": true,
+      "plan_key": "weekend",
+      "duration_days": 5,
+      "started_at": "2026-12-15T17:32:57.756868+00:00",
+      "expires_at": "2026-12-20T17:32:57.756868+00:00",
+      "payment_id": "6754db99e28a4daea749800c65010388",
+      "expiry_reminder_sent": false
+    }
+  },
+  "usage": {
+    "moderation": {
+      "1549839545573445774": {
+        "clear": 4
+      }
+    }
+  }
+}

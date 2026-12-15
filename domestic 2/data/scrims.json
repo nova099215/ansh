@@ -1,0 +1,309 @@
+{
+  "version": 1,
+  "scrims": {
+    "1549839545573445774": {
+      "name": "Ddf",
+      "slots": 3,
+      "assigned_role_id": 1555558780882653184,
+      "configured": [
+        "assigned_role_id",
+        "slots",
+        "name",
+        "lobby_number",
+        "open_time",
+        "registration_channel_id",
+        "slotlist_channel_id"
+      ],
+      "lobby_number": 2,
+      "open_time": "10:00 PM",
+      "groups": [
+        {
+          "group_number": 1,
+          "time": "10:00 PM",
+          "slots": 3,
+          "matches": 3
+        }
+      ],
+      "registration_channel_id": 1555558329290326108,
+      "slotlist_channel_id": 1556054056726823003,
+      "idp_admin_role_id": 1556422950822084690,
+      "setup_complete": true,
+      "is_open": true,
+      "teams": [],
+      "registration_message_id": 1582414707921264811,
+      "slotlist_message_ids": [
+        1582414709984858275
+      ],
+      "group_role_removal_dates": {
+        "1": "2026-12-15"
+      },
+      "additional_lobbies": {
+        "1": {
+          "name": "Vsh",
+          "slots": 3,
+          "assigned_role_id": 1555558919659720785,
+          "configured": [
+            "name",
+            "assigned_role_id",
+            "slots",
+            "open_time",
+            "lobby_number",
+            "registration_channel_id",
+            "slotlist_channel_id"
+          ],
+          "open_time": "5:00 PM",
+          "lobby_number": 1,
+          "registration_channel_id": 1556078649164169237,
+          "groups": [
+            {
+              "group_number": 1,
+              "time": "12:00 PM",
+              "slots": 3,
+              "matches": 2
+            }
+          ],
+          "slotlist_channel_id": 1560601661905567825,
+          "idp_admin_role_id": 1556422950822084690,
+          "setup_complete": true,
+          "is_open": true,
+          "teams": [],
+          "registration_message_id": 1582415187573743748,
+          "slotlist_message_ids": [
+            1582455886780174357
+          ],
+          "group_role_removal_dates": {
+            "1": "2026-12-15"
+          }
+        }
+      }
+    },
+    "1570845728618582106": {
+      "name": "Hsjjs",
+      "slots": 3,
+      "assigned_role_id": 1582415894011711609,
+      "configured": [
+        "slots",
+        "name",
+        "assigned_role_id",
+        "lobby_number",
+        "open_time",
+        "registration_channel_id",
+        "slotlist_channel_id"
+      ],
+      "lobby_number": 1,
+      "open_time": "05:00 PM",
+      "groups": [
+        {
+          "group_number": 1,
+          "time": "10:00 PM",
+          "slots": 2,
+          "matches": 2
+        }
+      ],
+      "registration_channel_id": 1570845729079959685,
+      "slotlist_channel_id": 1570845729079959686,
+      "idp_admin_role_id": 1582416149478506787,
+      "setup_complete": true,
+      "is_open": true,
+      "teams": [],
+      "registration_message_id": 1582416155317108890,
+      "slotlist_message_ids": [
+        1582416158206730302
+      ],
+      "group_role_removal_dates": {
+        "1": "2026-12-15"
+      },
+      "additional_lobbies": {
+        "2": {
+          "name": "Hdhd",
+          "slots": 3,
+          "assigned_role_id": 1582415894011711609,
+          "configured": [
+            "assigned_role_id",
+            "slots",
+            "name",
+            "lobby_number",
+            "open_time",
+            "registration_channel_id",
+            "slotlist_channel_id"
+          ],
+          "lobby_number": 2,
+          "open_time": "6:00 AM",
+          "registration_channel_id": 1570845729079959684,
+          "slotlist_channel_id": 1570845729079959690,
+          "groups": [
+            {
+              "group_number": 1,
+              "time": "10:00 PM",
+              "slots": 4,
+              "matches": 3
+            }
+          ],
+          "idp_admin_role_id": 1582416149478506787,
+          "setup_complete": true,
+          "is_open": true,
+          "teams": [],
+          "registration_message_id": 1582416591466012683,
+          "slotlist_message_ids": [
+            1582416594208948336
+          ],
+          "group_role_removal_dates": {
+            "1": "2026-12-15"
+          }
+        }
+      }
+    },
+    "1582417980686475306": {
+      "name": "Hajajs",
+      "slots": 3,
+      "assigned_role_id": 1582418323625345046,
+      "configured": [
+        "assigned_role_id",
+        "slots",
+        "name",
+        "lobby_number",
+        "open_time",
+        "registration_channel_id",
+        "slotlist_channel_id"
+      ],
+      "lobby_number": 2,
+      "open_time": "06:00 PM",
+      "groups": [
+        {
+          "group_number": 1,
+          "time": "10:00 PM",
+          "slots": 5,
+          "matches": 4
+        }
+      ],
+      "registration_channel_id": 1582418071690412214,
+      "slotlist_channel_id": 1582418053327626291,
+      "idp_admin_role_id": 1582418734499500033,
+      "setup_complete": true,
+      "is_open": true,
+      "teams": [],
+      "registration_message_id": 1582418738920165569,
+      "slotlist_message_ids": [
+        1582418741533221057
+      ],
+      "group_role_removal_dates": {
+        "1": "2026-12-15"
+      },
+      "additional_lobbies": {
+        "4": {
+          "name": "Zbhzjs",
+          "slots": 3,
+          "assigned_role_id": 1582418350250791044,
+          "configured": [
+            "assigned_role_id",
+            "slots",
+            "name",
+            "lobby_number",
+            "open_time",
+            "registration_channel_id",
+            "slotlist_channel_id"
+          ],
+          "lobby_number": 4,
+          "open_time": "09:00 PM",
+          "groups": [
+            {
+              "group_number": 2,
+              "time": "10:00 PM",
+              "slots": 3,
+              "matches": 2
+            }
+          ],
+          "registration_channel_id": 1582418088790331472,
+          "slotlist_channel_id": 1582418114597879898,
+          "idp_admin_role_id": 1582418734499500033,
+          "setup_complete": true,
+          "is_open": true,
+          "teams": [],
+          "registration_message_id": 1582419123361816707,
+          "slotlist_message_ids": [
+            1582419126272663754
+          ],
+          "group_role_removal_dates": {
+            "2": "2026-12-15"
+          }
+        }
+      }
+    },
+    "1582339880480931843": {
+      "name": "Sbhshs",
+      "slots": 3,
+      "assigned_role_id": 1582449518425940128,
+      "configured": [
+        "assigned_role_id",
+        "slots",
+        "name",
+        "lobby_number",
+        "open_time",
+        "registration_channel_id",
+        "slotlist_channel_id"
+      ],
+      "lobby_number": 1,
+      "open_time": "5:00 PM",
+      "groups": [
+        {
+          "group_number": 1,
+          "time": "5:00 PM",
+          "slots": 4,
+          "matches": 1
+        }
+      ],
+      "registration_channel_id": 1582391922088218705,
+      "slotlist_channel_id": 1582339881433301002,
+      "idp_admin_role_id": 1582449841521295460,
+      "setup_complete": true,
+      "is_open": true,
+      "teams": [],
+      "registration_message_id": 1582449846424440853,
+      "slotlist_message_ids": [
+        1582449849830477964
+      ],
+      "group_role_removal_dates": {
+        "1": "2026-12-15"
+      },
+      "additional_lobbies": {
+        "2": {
+          "name": "Nsmsk",
+          "slots": 3,
+          "assigned_role_id": 1582449495701061673,
+          "configured": [
+            "assigned_role_id",
+            "slots",
+            "name",
+            "lobby_number",
+            "open_time",
+            "registration_channel_id",
+            "slotlist_channel_id"
+          ],
+          "lobby_number": 2,
+          "open_time": "2:00 PM",
+          "groups": [
+            {
+              "group_number": 2,
+              "time": "10:00 PM",
+              "slots": 5,
+              "matches": 3
+            }
+          ],
+          "registration_channel_id": 1582339881433301002,
+          "slotlist_channel_id": 1582391922088218705,
+          "idp_admin_role_id": 1582449841521295460,
+          "setup_complete": true,
+          "is_open": true,
+          "teams": [],
+          "registration_message_id": 1582450182983909538,
+          "slotlist_message_ids": [
+            1582450185534054511
+          ],
+          "group_role_removal_dates": {
+            "2": "2026-12-15"
+          }
+        }
+      }
+    }
+  }
+}
